@@ -1,0 +1,207 @@
+@import url('https://fonts.cdnfonts.com/css/gilroy-bold');
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy-Bold';
+}
+
+.container{
+    width: 943px;
+    margin: 0 auto;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 33px;
+    margin-bottom: 31px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+    color: #828282;
+}
+
+.nav_home{
+    color: black;
+}
+
+.head_main{
+    display: flex;
+    justify-content: space-between;
+    height: 188px;
+    align-items: center;
+}
+
+.head_name p {
+    font-size: 47px;
+    font-weight: 400;
+    color: black;
+}
+
+.head_work p {
+    font-size: 18px;
+    font-weight: 400;
+    color: black;
+}
+
+.head_languags p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #828282;
+    transform: rotate(180deg);
+    writing-mode: vertical-lr;
+    
+}
+.head_languags span{
+    color: black;
+}
+header img {
+    width: 943px;
+}
+
+main{
+    background-color: #f6f6f6;
+}
+
+.abute_me{
+    text-align: center;
+    background-color: #f6f6f6;
+    padding: 120px 0;
+}
+
+.abute_me h3{
+    font-size: 34px;
+    font-weight: 400 ;
+}
+.abute_me p{
+    font-size: 18px;
+    font-weight: 400;
+    margin: 17px 0;
+}
+
+.skills{
+    text-align: center;
+    padding: 90px 0 110px 0;
+    background-color: #FFFFFF;
+}
+
+.skills h3{
+    font-size: 34px;
+    font-weight: 400;
+    padding-bottom: 69px;
+}
+
+.skills p{
+    font-size: 18px;
+    font-weight: 400;
+    padding-bottom: 83px;
+}
+.tools{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tools img{
+    width: 166px;
+    height: 206px;
+
+}
+
+.portfolio{
+    text-align: center;
+    padding: 112px 0 99px 0;
+    /* background-color: #f6f6f6; */
+}
+
+
+.portfolio h3{
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.portfolio a{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.portfolio img{
+    width: 100%;
+    margin: 47px 0 44px 0;
+}
+
+.reebok {
+    text-align: center;
+}
+.reebok img{
+    width: 100%;
+    margin: 99px 0 44px 0;
+}
+.reebok a {
+    font-size: 18px;
+    font-weight: 400;
+    color: black;
+}
+
+.braun{
+    text-align: center;
+}
+
+.braun img{
+    width: 100%;
+    margin: 99px 0 45px 0;
+}
+
+.braun a{
+    font-size: 18px;
+    font-weight: 400;
+    color: black;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 114px 0 123px 0;
+}
+
+footer h3{
+    font-size: 34px ;
+    font-weight: 400;
+    color: black;
+}
+
+footer p{
+    font-size: 18px;
+    font-weight: 400;
+    color: black;
+    margin:  20px 0 29px 0;
+    text-align: center;
+}
+
+footer button{
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: white;
+    background-color: black;
+}
+
+footer img{
+    margin: 85px 0 45px 0;
+}
+
+footer span {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    color: #828282;
+}
